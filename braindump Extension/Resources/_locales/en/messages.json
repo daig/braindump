@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "Braindump",
+        "description": "The display name for the extension."
+    },
+    "extension_description": {
+        "message": "Snapshot every tab in the current window: URL, full HTML, and a screenshot, into a folder under ~/Downloads.",
+        "description": "Description of what the extension does."
+    }
+}

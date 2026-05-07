@@ -1,0 +1,85 @@
+:root { color-scheme: light dark; }
+
+body {
+    width: 320px;
+    padding: 12px 14px;
+    margin: 0;
+    font-family: -apple-system, system-ui, sans-serif;
+    font-size: 13px;
+}
+
+header {
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.status {
+    color: #666;
+    margin-bottom: 8px;
+    line-height: 1.35;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.bar {
+    height: 4px;
+    background: rgba(127, 127, 127, 0.2);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    width: 0%;
+    background: #0a84ff;
+    transition: width 120ms linear;
+}
+
+.result {
+    margin-top: 10px;
+    line-height: 1.35;
+}
+
+.result strong { font-weight: 600; }
+
+.result .session {
+    color: #666;
+    font-size: 12px;
+    margin-top: 4px;
+    word-break: break-all;
+}
+
+.hidden { display: none; }
+
+.log-details {
+    margin-top: 10px;
+    font-size: 11px;
+    color: #888;
+}
+
+.log-details summary {
+    cursor: pointer;
+    user-select: none;
+}
+
+.log-details pre {
+    margin: 6px 0 0;
+    max-height: 200px;
+    overflow: auto;
+    background: rgba(127, 127, 127, 0.08);
+    padding: 6px 8px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, monospace;
+    font-size: 10px;
+    line-height: 1.35;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+@media (prefers-color-scheme: dark) {
+    .status,
+    .result .session { color: #999; }
+    .bar { background: rgba(255, 255, 255, 0.15); }
+}
